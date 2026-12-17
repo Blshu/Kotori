@@ -59,5 +59,4 @@ dependencies {
     implementation("org.bouncycastle:bcpkix-jdk15to18:1.81")
     implementation("org.lsposed.hiddenapibypass:hiddenapibypass:4.3")
     implementation(project(":kotori-api"))
-    implementation("com.github.Blshu:kotori-api:v1.0.0")
 }
